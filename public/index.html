@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>음성 인식 챗봇</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="/skills/voice/voice-chat.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <header class="chat-header">
+      <h1>음성 인식 챗봇</h1>
+      <p class="browser-notice" id="browserNotice" hidden>
+        음성 인식은 Chrome 또는 Edge 브라우저에서 지원됩니다.
+      </p>
+    </header>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="message ai-message">
+        <div class="bubble">안녕하세요! 텍스트를 입력하거나 마이크 버튼을 눌러 음성으로 대화해보세요.</div>
+      </div>
+    </div>
+
+    <div class="chat-input-area">
+      <button class="mic-btn" id="micBtn" title="음성 인식">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+          <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+          <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+        </svg>
+      </button>
+      <input
+        type="text"
+        id="messageInput"
+        placeholder="메시지를 입력하세요..."
+        autocomplete="off"
+      />
+      <button class="send-btn" id="sendBtn" title="전송">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
